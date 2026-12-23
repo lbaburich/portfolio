@@ -1,0 +1,9 @@
+{
+  // Must match the project name in the Cloudflare dashboard.
+  "name": "portfolio",
+  "compatibility_date": "2026-12-22",
+  "assets": {
+    // Where `npm run build` puts the finished site.
+    "directory": "./dist"
+  }
+}
