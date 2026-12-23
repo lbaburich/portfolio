@@ -1,0 +1,42 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/bricolage-grotesque/opsz.css';
+
+/* Design tokens. Each --color-* becomes a Tailwind class: bg-ink, text-cobalt, and so on. */
+@theme {
+  --font-sans: 'Bricolage Grotesque Variable', system-ui, sans-serif;
+  --color-ink: #1b1f3b;
+  --color-cobalt: #2a45e0;
+  --color-periwinkle: #8fa0ff;
+  --color-marigold: #ffc53d;
+  --color-mint: #cdefd9;
+  --color-haze: #e8ecff;
+  --color-mist: #f1f2f7;
+  --radius-shelf: 1.75rem;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-white text-lg/normal text-ink;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-cobalt);
+    outline-offset: 3px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+}
